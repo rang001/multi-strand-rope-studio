@@ -1,6 +1,8 @@
-# Multi-Strand Rope Studio 多股缠绕绳索工作台
+# Blender 绳索建模与动画插件｜Multi-Strand Rope Studio
 
-**Blender 程序化绳索建模与动画插件**
+**一款面向 Blender 的程序化多股绳索建模、曲线绑定、骨骼控制与动画插件。**
+
+搜索关键词：Blender 插件、Blender 绳索插件、绳索建模、程序化建模、多股绳索、曲线绑定、骨骼绑定、Blender 动画。
 
 - 当前源码版本：**v1.9.7**
 - 插件声明的 Blender 目标版本：**5.0.0**

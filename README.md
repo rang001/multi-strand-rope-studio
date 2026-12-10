@@ -1,10 +1,10 @@
-# Multi-Strand Rope Studio
+# Blender 绳索建模与动画插件 | Multi-Strand Rope Studio
 
-**多股缠绕绳索工作台 | Blender Add-on**
+**Blender Add-on · Procedural Multi-Strand Rope Modeling, Rigging & Animation**
 
 [简体中文](README_CN.md) · [English](README_EN.md)
 
-Multi-Strand Rope Studio is a Blender add-on for procedural multi-strand rope modeling, curve-driven paths, rigging, editable animation, matrix duplication, and material setup.
+Multi-Strand Rope Studio is a **Blender add-on** for procedural multi-strand rope modeling, curve-driven paths, rigging, editable animation, matrix duplication, and material setup. 中文关键词：Blender 插件、绳索建模插件、多股绳索、曲线绑定、骨骼绑定、Blender 动画插件。
 
 > Current source version: **v1.9.7**  
 > Blender target declared by the add-on: **5.0.0**  

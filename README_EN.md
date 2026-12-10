@@ -1,6 +1,8 @@
-# Multi-Strand Rope Studio
+# Blender Rope Modeling & Animation Add-on | Multi-Strand Rope Studio
 
-A Blender add-on for procedural multi-strand rope modeling, rigging, and animation.
+**A procedural multi-strand rope modeling, curve rigging, bone control, and animation add-on for Blender.**
+
+Keywords: Blender add-on, Blender rope addon, procedural rope modeling, multi-strand rope, curve rigging, bone rigging, Blender animation.
 
 - Current source version: **v1.9.7**
 - Blender version declared in the add-on metadata: **5.0.0**
